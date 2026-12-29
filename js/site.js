@@ -7,7 +7,7 @@
  *   googlePlay: https://play.google.com/store/apps/details?id=no.matboka.app
  */
 window.MATBOKA_BUTIKK = {
-  appStore: '',
+  appStore: 'https://apps.apple.com/no/app/matboka/id6833553891',
   googlePlay: '',
 };
 
